@@ -12,8 +12,8 @@ importers:
         specifier: ^0.9.9
         version: 0.9.12(prettier@3.10.1)(typescript@6.0.3)
       '@fontsource-variable/inter':
-        specifier: ^5.2.8
-        version: 5.3.0
+        specifier: ^6.0.0
+        version: 6.0.2
       '@iconify-json/tabler':
         specifier: ^1.2.35
         version: 1.2.48
@@ -311,8 +311,8 @@ packages:
   '@emnapi/wasi-threads@2.2.0':
     resolution: {integrity: sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==}
 
-  '@fontsource-variable/inter@5.3.0':
-    resolution: {integrity: sha512-OupL48va4JNofb97w6NYeF9S7W/kHNKM0Er8Dem5nqi4jeOLrVJDoE8tZEpnMJmtkvNbB1EIPPwHcdkF6b1oUA==}
+  '@fontsource-variable/inter@6.0.2':
+    resolution: {integrity: sha512-uAlj+iKhhJb1UCISBoaEvsUrZXHK/ku2MP63EB9jTkODXic6Huob0PSAkXhWLuGEN7Ug5lpjDtGF/T56ku3tNA==}
 
   '@iconify-json/tabler@1.2.48':
     resolution: {integrity: sha512-ch46eIJ82lWPNML3IKjBlxRwJI1iHyllP/zJFphANyBsS2EWDntL+pRe7G0Cn7/46wJ0zgZiJqp84o/WHF3Eug==}
@@ -2229,7 +2229,7 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@fontsource-variable/inter@5.3.0': {}
+  '@fontsource-variable/inter@6.0.2': {}
 
   '@iconify-json/tabler@1.2.48':
     dependencies:
